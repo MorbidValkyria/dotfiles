@@ -1,0 +1,50 @@
+# Hyprland Kath - Matching SDDM Theme
+
+# Background
+image=/usr/share/sddm/themes/sddm-astronaut-theme/Backgrounds/hyprland_kath.png
+scaling=fill
+color=0b1120
+
+# Unlock indicator
+indicator-radius=85
+indicator-thickness=5
+
+# Typography
+font=monospace
+font-size=18
+
+# Default appearance
+inside-color=101b35cc
+ring-color=93c5fdff
+text-color=dbeafeff
+separator-color=00000000
+line-uses-inside
+
+# Keyboard feedback
+key-hl-color=38bdf8ff
+bs-hl-color=c084fcff
+
+# Verifying password
+inside-ver-color=172554dd
+ring-ver-color=67e8f9ff
+text-ver-color=dbeafeff
+
+# Incorrect password
+inside-wrong-color=450a0add
+ring-wrong-color=f87171ff
+text-wrong-color=fecacaff
+
+# Cleared password
+inside-clear-color=101b35cc
+ring-clear-color=c084fcff
+text-clear-color=e9d5ffff
+
+# Caps Lock
+indicator-caps-lock
+inside-caps-lock-color=172554dd
+ring-caps-lock-color=fbbf24ff
+text-caps-lock-color=fef3c7ff
+
+# Behavior
+ignore-empty-password
+show-failed-attempts
